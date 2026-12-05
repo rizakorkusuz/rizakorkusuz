@@ -2,7 +2,7 @@
 
 <img src="assets/riza-korkusuz.jpg" alt="Portrait of Rıza Korkusuz" width="200" height="200">
 
-**Rıza Korkusuz** (also written Riza Korkusuz) — IT support and service desk, based in San Diego, CA.
+**Rıza Korkusuz** (Riza Korkusuz), IT Support Specialist in San Diego, CA — IT support and service desk.
 
 I work on technical support: troubleshooting, clear ticket documentation, and practical runbooks. The repositories below are sample and study material, free of any employer or customer information.
 
@@ -11,6 +11,7 @@ I work on technical support: troubleshooting, clear ticket documentation, and pr
 - Website: https://rizakorkusuz.com
 - Medium: https://medium.com/@rizakorkusuz
 - LinkedIn: https://www.linkedin.com/in/rizakorkusuz
+- Academic profile (DergiPark): https://dergipark.org.tr/en/pub/@rizakorkusuz
 
 ## IT support repositories by Riza Korkusuz
 
